@@ -173,4 +173,111 @@
 .focus\:divide-orange-800:focus > :not([hidden]) ~ :not([hidden]) { border-color: #9a3412; }
 .focus\:divide-orange-900:focus > :not([hidden]) ~ :not([hidden]) { border-color: #7c2d12; }
 
+/* ==========================================================================
+   CADViewer Settings Global Skin (Navy Left Pane + Light Gray Right Pane)
+   ========================================================================== */
+body {
+  background-color: #f4f6f9 !important;
+}
+
+/* Right pane top sticky header */
+.lg\:pl-72 > div.sticky.top-0 {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+/* Left pane: desktop static sidebar & mobile off-canvas sidebar */
+.lg\:fixed.lg\:inset-y-0 > div,
+div[role="dialog"] .max-w-xs > div {
+  background: linear-gradient(180deg, #0b1437 0%, #09102e 100%) !important;
+  border-right: 1px solid #1e293b !important;
+  color: #cbd5e1 !important;
+}
+
+/* Logo container pill so dark-navy logo text is crisp against navy sidebar */
+.lg\:fixed.lg\:inset-y-0 > div > div.h-16 img,
+div[role="dialog"] .max-w-xs > div > div.h-16 img {
+  background-color: #ffffff;
+  border-radius: 0.375rem;
+  padding: 0.25rem 0.5rem;
+  height: 2.25rem !important;
+  width: auto !important;
+}
+
+/* Sidebar navigation links */
+.lg\:fixed.lg\:inset-y-0 nav a,
+div[role="dialog"] .max-w-xs nav a {
+  color: #cbd5e1 !important;
+  font-size: 0.75rem !important;
+  line-height: 1.25rem !important;
+  padding: 0.425rem 0.625rem !important;
+}
+
+.lg\:fixed.lg\:inset-y-0 nav a svg,
+div[role="dialog"] .max-w-xs nav a svg {
+  color: #94a3b8 !important;
+  width: 1.15rem !important;
+  height: 1.15rem !important;
+}
+
+.lg\:fixed.lg\:inset-y-0 nav a:hover,
+div[role="dialog"] .max-w-xs nav a:hover {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+}
+
+.lg\:fixed.lg\:inset-y-0 nav a:hover svg,
+div[role="dialog"] .max-w-xs nav a:hover svg {
+  color: #ffffff !important;
+}
+
+/* Active sidebar link (orange pill) */
+.lg\:fixed.lg\:inset-y-0 nav a.text-orange-600,
+.lg\:fixed.lg\:inset-y-0 nav a.bg-gray-50,
+div[role="dialog"] .max-w-xs nav a.text-orange-600,
+div[role="dialog"] .max-w-xs nav a.bg-gray-50 {
+  background-color: #ea580c !important;
+  color: #ffffff !important;
+}
+
+.lg\:fixed.lg\:inset-y-0 nav a.text-orange-600 svg,
+.lg\:fixed.lg\:inset-y-0 nav a.bg-gray-50 svg,
+div[role="dialog"] .max-w-xs nav a.text-orange-600 svg,
+div[role="dialog"] .max-w-xs nav a.bg-gray-50 svg {
+  color: #ffffff !important;
+}
+
+/* Useful Links section label & letter badges */
+.lg\:fixed.lg\:inset-y-0 nav .text-gray-400,
+div[role="dialog"] .max-w-xs nav .text-gray-400 {
+  color: #64748b !important;
+}
+
+.lg\:fixed.lg\:inset-y-0 nav a span.border-gray-200,
+div[role="dialog"] .max-w-xs nav a span.border-gray-200 {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+  color: #cbd5e1 !important;
+}
+
+/* Sidebar bottom cards (Conversion Cache & Version) */
+.lg\:fixed.lg\:inset-y-0 .mt-auto > div,
+div[role="dialog"] .max-w-xs .mt-auto > div {
+  background-color: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  color: #e2e8f0 !important;
+}
+
+.lg\:fixed.lg\:inset-y-0 .mt-auto .text-gray-600,
+.lg\:fixed.lg\:inset-y-0 .mt-auto .text-gray-500,
+div[role="dialog"] .max-w-xs .mt-auto .text-gray-600,
+div[role="dialog"] .max-w-xs .mt-auto .text-gray-500 {
+  color: #94a3b8 !important;
+}
+
+.lg\:fixed.lg\:inset-y-0 .mt-auto .text-gray-800,
+div[role="dialog"] .max-w-xs .mt-auto .text-gray-800 {
+  color: #f8fafc !important;
+}
+
 

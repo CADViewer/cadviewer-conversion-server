@@ -1,6 +1,6 @@
 {
   "name": "cadviewer-conversion-server",
-  "version": "12.29.3",
+  "version": "12.34.2",
   "description": "CADViewer NodeJS Server Encapsulation of CAD Converters",
   "main": "app.js",
   "jest": {
@@ -40,6 +40,7 @@
     "formidable": "^3.4.5",
     "image-size": "^1.0.0",
     "is-gzip": "^2.0.0",
+    "js-yaml": "^4.3.3",
     "jsonwebtoken": "^9.0.2",
     "morgan": "^1.10.0",
     "multer": "^1.4.5-lts.1",
